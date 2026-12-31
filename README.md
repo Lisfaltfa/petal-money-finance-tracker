@@ -6,6 +6,31 @@ A responsive, browser-local personal finance dashboard for tracking daily spendi
 
 [Launch Petal Money](https://lisfaltfa.github.io/petal-money-finance-tracker/)
 
+## Application Preview
+
+All screenshots use synthetic financial data for demonstration purposes.
+
+### Password Protection
+![Login](screenshots/login.png)
+
+### Overview Dashboard
+![Overview](screenshots/Overview.png)
+
+### Multiple Wallet Management
+![Wallets](screenshots/Wallets.png)
+
+### Daily Spending Tracker
+![Daily Spending](screenshots/Daily%20Spending.png)
+
+### Weekly Spending Analysis
+![Weekly Report](screenshots/Weekly%20Report.png)
+
+### Budget Management
+![Budgets](screenshots/Budgets.png)
+
+### Savings Goals
+![Saving Goals](screenshots/Saving%20Goals.png)
+
 ## Features
 
 - Income and expense ledger, filtering and CSV export.
