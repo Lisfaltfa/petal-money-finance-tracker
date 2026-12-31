@@ -2,6 +2,10 @@
 
 A responsive, browser-local personal finance dashboard for tracking daily spending, budgeting, balances and financial habits. Built as an AI-assisted personal portfolio project, using HTML, CSS, and vanilla JavaScript.
 
+## Live Demo
+
+[Launch Petal Money](https://lisfaltfa.github.io/petal-money-finance-tracker/)
+
 ## Features
 
 - Income and expense ledger, filtering and CSV export.
