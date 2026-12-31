@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Petal Money · Finance Planner",
+  "short_name": "Petal Money",
+  "description": "A private personal finance planner for manual records and budgets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff5ee",
+  "theme_color": "#34775d",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
