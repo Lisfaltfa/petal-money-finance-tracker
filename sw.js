@@ -2,11 +2,11 @@
 // This service worker caches only the public static application shell.
 // The encrypted vault remains in the app's existing browser storage.
 const APP = "petal-money";
-const VERSION = 'offline-1';
+const VERSION = 'public-cloud-2';
 const ROOT = new URL(self.registration.scope);
 const PREFIX = APP+'-pwa::'+ROOT.href+'::';
 const CACHE = PREFIX+VERSION;
-const CORE = ["index.html", "app.js", "style.css", "pwa.js?v=offline1", "pwa.css?v=offline1", "manifest.webmanifest", "icon-192.png", "icon-512.png"].map(path=>new URL(path,ROOT).href);
+const CORE = ["index.html", "cloud-sync.js?v=public2", "cloud.css?v=public2", "app.js?v=sync1", "style.css", "pwa.js?v=offline1", "pwa.css?v=offline1", "manifest.webmanifest", "icon-192.png", "icon-512.png"].map(path=>new URL(path,ROOT).href);
 const INDEX = new URL('index.html',ROOT).href;
 const ASSETS = new Set(CORE);
 self.addEventListener('install',event=>{
